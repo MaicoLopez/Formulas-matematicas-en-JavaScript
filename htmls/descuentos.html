@@ -1,0 +1,61 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Taller de matematicas con JavaScript</title>
+  </head>
+  <body>
+    <a href="../index.html">Regresar</a>
+    <h1>Tienda de Ropa</h1>
+
+    <p>Practica individual de descuentos de ropa</p>
+    <br />
+    <br />
+
+    <form id="Descuentos">
+      <div>
+        <label for="precio">Ingrese el precio del producto: </label>
+        <input type="number" id="precio" name="precio" placeholder="Precio " />
+      </div>
+      <br />
+      <div>
+        <!-- <label for="descuento">Ingrese el descuento del producto: </label> -->
+        <!-- <input
+          type="number"
+          id="descuento"
+          name="descuento"
+          placeholder="Descuento"
+        /> -->
+        <label for="descuento">Ingresa el cupon de descuento: </label>
+        <input
+          type="text"
+          id="descuento"
+          name="descuento"
+          placeholder="Cupon"
+        />
+        <!-- <select name="descuento" id="descuento">
+          <option value=""></option>
+          <option value="25">Descuento 25%</option>
+          <option value="50">Descuento 50%</option>
+          <option value="75">Descuento 75%</option>
+        </select> -->
+      </div>
+      <br />
+      <button type="submit">Calcular</button>
+
+      <div id="resultado" hidden>
+        <h3>Resultado:</h3>
+        <p><strong>Costo de la ropa: </strong> <span id="resPrecio"></span></p>
+        <p><strong>Descuento: </strong> <span id="resDescuento"></span></p>
+        <p>
+          <strong>El costo total con descuento:</strong>
+          <span id="res"></span>
+        </p>
+      </div>
+
+      <div id="errorMessages"></div>
+    </form>
+  </body>
+
+  <script src="../js/descuentos.js"></script>
+</html>
