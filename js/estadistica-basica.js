@@ -127,6 +127,12 @@ const obj = {
 
 solution(obj);
 
+EstadisticasBasicas.ordenarLista = function ordenarLista(listaDesordenada) {
+    function ordenarListaSort(valorAcumulado, nuevoValor) {
+        return valorAcumulado - nuevoValor
+    }
+    return listaDesordenada.sort(ordenarListaSort);
+}
 
 
 ///////////////////// Moda /////////////////////////
